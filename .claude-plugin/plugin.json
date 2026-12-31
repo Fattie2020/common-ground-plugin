@@ -1,0 +1,40 @@
+{
+  "name": "common-ground",
+  "displayName": "NYC Records by Common Ground",
+  "version": "1.0.0",
+  "description": "Check New York City buildings, schools and neighborhoods: violations, sales, rent-stabilized homes and test scores. From public records, with a link to each dataset.",
+  "author": {
+    "name": "Common Ground",
+    "email": "contact@common-ground.nyc"
+  },
+  "homepage": "https://common-ground.nyc",
+  "license": "MIT",
+  "keywords": [
+    "nyc building violations",
+    "hpd violations",
+    "nyc landlord",
+    "nyc apartment",
+    "rent stabilized apartment",
+    "nyc housing",
+    "nyc property records",
+    "property sales",
+    "nyc public records",
+    "nyc open data",
+    "nyc real estate",
+    "new york city buildings",
+    "nyc schools",
+    "school test scores",
+    "school admissions",
+    "nyc neighborhood",
+    "community district",
+    "demographics",
+    "bedbug reports",
+    "heat complaints",
+    "eviction records",
+    "flood risk",
+    "restaurant inspections",
+    "police precinct",
+    "city data"
+  ],
+  "privacyPolicyUrl": "https://common-ground.nyc/privacy"
+}
