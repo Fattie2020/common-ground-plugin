@@ -1,7 +1,7 @@
 {
   "name": "common-ground",
   "displayName": "NYC Records by Common Ground",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check New York City buildings, schools and neighborhoods: violations, sales, rent-stabilized homes and test scores. From public records, with a link to each dataset.",
   "author": {
     "name": "Common Ground",
@@ -34,7 +34,7 @@
     "flood risk",
     "restaurant inspections",
     "police precinct",
-    "city data"
+    "ice arrests"
   ],
   "privacyPolicyUrl": "https://common-ground.nyc/privacy"
 }
