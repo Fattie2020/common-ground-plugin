@@ -23,7 +23,7 @@ Claude opens one page of ours with the conditions. Read it, then accept. You do 
 
 ## What it sends
 
-Claude sends the server a search: a place, search words, a dataset and filters. It does not send your chat. The server does not keep the search, with one exception: the temporary tables below. For some questions, the server asks the city's open data portal for the records.
+Claude sends the server a search: a place, search words, a dataset and filters. It does not send your chat. The server does not store the search, with one exception: the temporary tables below. To answer faster, it can hold some search words in its working memory, without a link to you. It uses them for up to one hour. For some questions, the server asks the city's open data portal for the records.
 
 **Temporary tables.** If a question needs a calculation, the server copies the public records that it needs to a temporary table. It keeps that table, with the place, the dataset, the columns and the filters, until about 30 minutes after the last use. Columns that we mark as personal data do not go in the table. Cloudflare stores the table and runs the calculation.
 

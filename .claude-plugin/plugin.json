@@ -1,7 +1,7 @@
 {
   "name": "common-ground",
   "displayName": "NYC Records by Common Ground",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Check New York City buildings, schools and neighborhoods: violations, sales, rent-stabilized homes and test scores. From public records, with a link to each dataset.",
   "author": {
     "name": "Common Ground",
@@ -36,5 +36,8 @@
     "police precinct",
     "ice arrests"
   ],
-  "privacyPolicyUrl": "https://common-ground.nyc/privacy"
+  "privacyPolicyUrl": "https://common-ground.nyc/privacy",
+  "termsOfServiceUrl": "https://common-ground.nyc/terms",
+  "documentationUrl": "https://common-ground.nyc/docs",
+  "supportUrl": "https://common-ground.nyc/support"
 }
